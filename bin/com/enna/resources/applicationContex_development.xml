@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans profile="development" xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+		
+		<bean id="dbbean" class="com.enna.beans.DBBean">
+			<property name="driverClass" value="oracle.jdbc.OracleDriver"/>
+			<property name="driverUrl" value="jdbc:oracle:thin:@localhost:1521:XE"/>
+			<property name="dbUserName" value="System"/>
+			<property name="dbPassword" value="15240"/>
+		</bean>
+	
+</beans>
